@@ -29,7 +29,7 @@ Builds exact geometry ASTs (`Circle`, `Arc`, `LineSegment`, `Polygon`, `Spline`)
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/ufo-sacred-geometry.git
+git clone https://github.com/NullAITech/ufo-sacred-geometry.git
 cd ufo-sacred-geometry
 python3 -m pip install -e ".[dev]"
 ufogeom serve --host 127.0.0.1 --port 8083
@@ -127,8 +127,8 @@ UFO Sacred Geometry Studio is 100% free and open source with zero paywalls.
 
 - Optional community support: [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - Solana Tip Address: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK` (`solana:GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`)
-- Zoth Studio v2 Dossier: [https://zoth.nullai.tech/tools/ufo-sacred-geometry](https://zoth.nullai.tech/tools/ufo-sacred-geometry)
+- Zoth Studio v2 Dossier: [https://zoth.tech/tools/ufo-sacred-geometry](https://zoth.tech/tools/ufo-sacred-geometry)
 
 ## License & Attribution
 
-Released under the [MIT License](LICENSE). Engineered by **Neal Frazier Tech** (`@1nc0gn30`, [github.com/1nc0gn30/ufo-sacred-geometry](https://github.com/1nc0gn30/ufo-sacred-geometry)) • [NullAI Platform](https://nullai.tech) • Cataloged in [Zoth Studio](https://zoth.nullai.tech).
+Released under the [MIT License](LICENSE). Engineered by **Neal Frazier Tech** (`@1nc0gn30`, [github.com/NullAITech/ufo-sacred-geometry](https://github.com/NullAITech/ufo-sacred-geometry)) • [NullAI Platform](https://nullai.tech) • Cataloged in [Zoth Studio](https://zoth.tech).
